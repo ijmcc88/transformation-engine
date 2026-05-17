@@ -1,0 +1,10 @@
+{
+  "name": "transformation-engine",
+  "version": "1.4.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node --check app.js && node build.mjs --test-only"
+  }
+}
